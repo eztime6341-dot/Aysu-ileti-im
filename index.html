@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aysu İletişim | Akıllı Mağaza & Stok Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="userView">
+        <div class="navbar">
+            <div class="logo"><i class="fas fa-mobile-alt"></i> AYSU İLETİŞİM</div>
+            <div class="nav-right">
+                <a href="https://www.instagram.com/aysu_iletisim5941" target="_blank" class="insta-nav-btn">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <button class="admin-nav-btn" onclick="openPasswordModal()">
+                    <i class="fas fa-user-shield"></i> Admin Paneli
+                </button>
+            </div>
+        </div>
+
+        <div class="hero">
+            <div class="hero-overlay">
+                <h1>Aysu İletişim & Teknik Servis</h1>
+                <p><i class="fas fa-map-marker-alt"></i> Çerkezköy'de Güvenilir Teknolojik Çözümler</p>
+                <div class="hero-badges">
+                    <span><i class="fas fa-check-circle"></i> Orijinal Parça</span>
+                    <span><i class="fas fa-check-circle"></i> 6 Ay Garanti</span>
+                    <span><i class="fas fa-check-circle"></i> Peşin Ödeme</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="badges-container">
+            <div class="badge"><i class="fas fa-bolt"></i> 30 Dk. Servis</div>
+            <div class="badge"><i class="fas fa-shield-alt"></i> Garantili Parça</div>
+            <div class="badge"><i class="fas fa-camera"></i> Fotoğraflı Canlı Stok</div>
+        </div>
+
+        <div class="section bg-darker">
+            <h2><i class="fas fa-star"></i> Neden Aysu İletişim?</h2>
+            <div class="why-us-grid">
+                <div class="why-us-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>30 Dakika Servis</h4>
+                    <p>Beklemeden, hızlıca</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Garantili İşçilik</h4>
+                    <p>Tüm tamirlerde garanti</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h4>Uygun Fiyat</h4>
+                    <p>Piyasadaki en iyi fiyat</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fas fa-thumbs-up"></i>
+                    <h4>Memnuniyet</h4>
+                    <p>Yüzlerce mutlu müşteri</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-phone-android"></i> Telefon Bölümü</h2>
+            <div class="products-grid" id="user-telefon-container"></div>
+        </div>
+
+        <div class="section bg-darker">
+            <h2><i class="fas fa-mobile"></i> Kılıf Bölümü</h2>
+            <div class="products-grid" id="user-kilif-container"></div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-plug"></i> Aksesuar & İhtiyaç Bölümü</h2>
+            <div class="products-grid" id="user-aksesuar-container"></div>
+        </div>
+
+        <div class="section bg-darker">
+            <h2><i class="fas fa-handshake"></i> Telefonunu Bize Sat / Takas Yap</h2>
+            <div class="card clear-card">
+                <h3>Formu Doldur, WhatsApp'tan Anında Fiyat Teklifi Al</h3>
+                <div class="user-offer-form">
+                    <input type="text" id="offerModel" placeholder="Telefonun Modeli (Örn: iPhone 11)">
+                    <input type="text" id="offerStorage" placeholder="Hafıza (Örn: 128 GB)">
+                    <input type="text" id="offerState" placeholder="Kozmetik Durumu (Örn: 10 üzerinden 9, Çiziksiz)">
+                    <button type="button" class="offer-submit-btn" onclick="sendDeviceOffer()">
+                        <i class="fab fa-whatsapp"></i> Fiyat Teklifi Al
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-screwdriver-wrench"></i> Profesyonel Teknik Servis</h2>
+            
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1597740985671-2a8a3b80f02e?w=500&auto=format&fit=crop&q=60" alt="Ekran">
+                <div class="service-info">
+                    <h3>Ekran & Cam Değişimi</h3>
+                    <p>Kırık ve çatlak ekranlarınızı orijinal panellerle 30 dakikada yeniliyoruz.</p>
+                </div>
+            </div>
+            
+            <div class="service-card" style="margin-top: 10px;">
+                <img src="https://images.unsplash.com/photo-1588515603068-48e855d27f70?w=500&auto=format&fit=crop&q=60" alt="Batarya">
+                <div class="service-info">
+                    <h3>Batarya Değişimi</h3>
+                    <p>Orjinal bataryalar ile cihazınızın ömrünü uzatın. 6 ay garanti.</p>
+                </div>
+            </div>
+            
+            <div class="service-card" style="margin-top: 10px;">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=60" alt="Sarj">
+                <div class="service-info">
+                    <h3>Şarj Soketi & Mikrofon Tamiri</h3>
+                    <p>Şarj olmuyor mu? Mikrofon kesik mi? Hemen çözüm.</p>
+                </div>
+            </div>
+            
+            <div class="service-card" style="margin-top: 10px;">
+                <img src="https://images.unsplash.com/photo-1556656793-02715d8dd660?w=500&auto=format&fit=crop&q=60" alt="Yazilim">
+                <div class="service-info">
+                    <h3>Yazılım & Format</h3>
+                    <p>Donma, kasma, virüs temizliği. Verileriniz güvende.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section bg-darker">
+            <h2><i class="fas fa-comments"></i> Müşterilerimiz Ne Diyor?</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"iPhone 11 ekranımı 20 dakikada değiştirdiler, çok memnun kaldım."</p>
+                    <span>- Ahmet K.</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Telefonumu sattım, piyasadan çok daha iyi fiyat verdiler."</p>
+                    <span>- Selin Y.</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p>"Kılıf ve aksesuar çeşidi çok fazla, her zaman buradan alıyorum."</p>
+                    <span>- Burak T.</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="cartBar" class="cart-bar" style="display: none;" onclick="sendCartToWhatsApp()">
+            <div class="cart-bar-content">
+                <i class="fas fa-shopping-basket"></i>
+                <span id="cartCount">0 Ürün Seçildi</span>
+                <span class="cart-send-text">WhatsApp'a Aktar <i class="fas fa-arrow-right"></i></span>
+            </div>
+        </div>
+
+        <a href="https://wa.me/905055498591?text=Merhaba%20Aysu%20İletişim%2C%20bilgi%20almak%20istiyorum." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="whatsapp-float">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <div class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-mobile-alt"></i> AYSU İLETİŞİM
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Çerkezköy, Tekirdağ</p>
+                    <p><i class="fas fa-phone"></i> 0505 549 85 91</p>
+                    <p><i class="fas fa-clock"></i> Her gün 09:00 - 20:00</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://wa.me/905055498591" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/aysu_iletisim5941" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="footer-copy">
+                    © 2026 Aysu İletişim. Tüm hakları saklıdır.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="passwordModal" class="modal">
+        <div class="modal-content">
+            <h3>🔒 Yönetici Girişi</h3>
+            <input type="password" id="adminPasswordInput" placeholder="Şifre girin">
+            <div class="modal-buttons">
+                <button class="login-btn" onclick="checkAdminPassword()">Giriş Yap</button>
+                <button class="close-btn" onclick="closePasswordModal()">İptal</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="adminView" style="display: none;">
+        <div class="admin-header">
+            <div class="admin-header-left">
+                <div class="admin-avatar"><i class="fas fa-user-shield"></i></div>
+                <div class="admin-title-group">
+                    <h2>Enes Yönetim Paneli</h2>
+                    <span class="admin-status"><i class="fas fa-circle"></i> Çevrimiçi</span>
+                </div>
+            </div>
+            <div class="admin-header-right">
+                <a href="https://www.instagram.com/aysu_iletisim5941" target="_blank" class="admin-insta-btn">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <button class="exit-btn" onclick="exitAdminPanel()"><i class="fas fa-store"></i> Vitrine Dön</button>
+            </div>
+        </div>
+
+        <div class="admin-dashboard">
+            <div class="stat-card">
+                <i class="fas fa-box"></i>
+                <div class="stat-number" id="totalProducts">0</div>
+                <div class="stat-label">Toplam Ürün</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-mobile-alt"></i>
+                <div class="stat-number" id="telefonCount">0</div>
+                <div class="stat-label">Telefon</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-shield-alt"></i>
+                <div class="stat-number" id="kilifCount">0</div>
+                <div class="stat-label">Kılıf</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-plug"></i>
+                <div class="stat-number" id="aksesuarCount">0</div>
+                <div class="stat-label">Aksesuar</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="card">
+                <h3><i class="fas fa-plus-circle"></i> Yeni Ürün Girişi</h3>
+                <form onsubmit="event.preventDefault(); handleNewProduct();" class="admin-form">
+                    
+                    <div class="form-group">
+                        <label>Kategori</label>
+                        <select id="prodCategory" required>
+                            <option value="telefon">Telefon Bölümü</option>
+                            <option value="kilif">Kılıf Bölümü</option>
+                            <option value="aksesuar">Aksesuar & İhtiyaç</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label>Cihaz Durumu</label>
+                            <select id="prodCondition">
+                                <option value="Sıfır Kutulu">Sıfır Kutulu</option>
+                                <option value="Temiz 2. El">Temiz 2. El</option>
+                                <option value="Aksesuar">Aksesuar/Kılıf</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Stok Durumu</label>
+                            <select id="prodStockStatus">
+                                <option value="Stokta Var">Stokta Var</option>
+                                <option value="Son Cihaz!">Son Cihaz!</option>
+                                <option value="Tükendi">Tükendi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ürün Adı</label>
+                        <input type="text" id="prodName" placeholder="Örn: iPhone 13 Pro Max" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fiyatı</label>
+                        <input type="text" id="prodPrice" placeholder="Örn: 34.500 ₺" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Açıklama</label>
+                        <textarea id="prodDesc" rows="2" placeholder="Örn: %87 pil, hatasız..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ürün Fotoğrafı (Kameradan Çek veya Galeriden Seç)</label>
+                        <div class="file-input-wrapper">
+                            <button type="button" class="file-custom-btn"><i class="fas fa-camera"></i> Fotoğraf Çek / Yükle</button>
+                            <input type="file" id="prodImgFile" accept="image/*" onchange="previewAndProcessImage(this)" required>
+                        </div>
+                        <img id="imagePreview" class="img-preview-box" style="display:none;" alt="Önizleme">
+                    </div>
+
+                    <button type="submit" class="save-btn"><i class="fas fa-save"></i> Sisteme ve Vitrine İşle</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-boxes-stacked"></i> Stok Yönetimi</h2>
+            <h4 class="admin-cate-title"><i class="fas fa-mobile-alt"></i> Telefonlar</h4>
+            <div id="admin-telefon-container" class="admin-products-list"></div>
+            <h4 class="admin-cate-title"><i class="fas fa-shield-alt"></i> Kılıflar</h4>
+            <div id="admin-kilif-container" class="admin-products-list"></div>
+            <h4 class="admin-cate-title"><i class="fas fa-plug"></i> Aksesuarlar</h4>
+            <div id="admin-aksesuar-container" class="admin-products-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
